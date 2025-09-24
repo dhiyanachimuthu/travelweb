@@ -1,0 +1,604 @@
+#bookbtn{
+    border-radius: 0px;
+    border-color: white;
+    border-style: inset;
+    background-color: rgb(33, 121, 80);
+    width: 200px;
+    height: 50px;
+    border-width: 3px;
+    font-size:x-large;
+    width: fit-content;
+}
+
+
+body{
+    margin-left: 310px;
+    background-color: rgb(241, 222, 215);
+}
+a{
+    font-size: larger;
+    color:rgb(0, 0, 0);
+    text-decoration:none
+}
+#homepg{
+    background-image: url('homebg.jpg');
+    background-size:cover;
+    background-repeat: no-repeat;
+    
+    
+}
+
+.about_h1{
+   position: absolute;
+   top: 90px;
+   left: 30px;
+}
+
+.form{
+    height: 40px;
+    width:300px;
+    align-items: center;
+}
+
+
+.navbar{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: x-large;
+    padding: 20px;
+    
+}
+.div1{
+    display: flex;
+    flex-direction:row;
+    padding: 20px;
+    gap: 40px;
+}
+.div2{
+    display: flex;
+    flex-direction: row;
+    padding:20px ;
+    gap: 40px;
+}
+.div3{
+    display: flex;
+    flex-direction: row;
+    padding:20px ;
+    gap: 40px;
+}
+
+.div4{
+    display: flex;
+    flex-direction: row;
+    padding:20px ;
+    gap:40px;
+}
+.div5{
+    display: flex;
+    flex-direction: row;
+    padding:20px ;
+    gap:40px;
+}
+.div6{
+    display: flex;
+    flex-direction: row;
+    padding:20px ;
+    gap: 40px;}
+
+.bookdiv{
+    display: flex;
+    padding-right: 10px;
+    padding-left: 820px;
+    padding-top:0px;
+    padding-bottom:20px;
+}
+.suggestbox{
+    width:300px;
+    height:60px;
+    text-align: center;
+    padding-top:50px;
+}
+.submit{
+    font-size: larger;
+    width:310px;
+    height:40px;
+    background-color: rgb(255, 187, 0);
+}
+#backtohome{
+background-color: rgb(78, 175, 107);
+width:60px;
+height:30px;
+}
+#backtohome1{
+background-color: rgb(78, 175, 107);
+width:60px;
+height:30px;
+}
+#bookbtn{
+    width: 130px;
+    height: 55px;
+    font-size: large;
+    
+    color: rgb(35, 138, 26);
+
+}
+#vacation{
+    width: 310px;
+    height: 40px;
+    border-radius: 0px;
+    background-color: white;
+}
+.name{
+    position: absolute;
+    top: 20px;
+    left: 100px;
+    font-weight:bolder;
+    color: rgb(255, 255, 255);
+}
+.name1{
+    font-weight: bold;
+    position: absolute;
+    top: 60px;
+    left:20px;
+    font-weight: 300;
+    color: rgb(255, 255, 255);
+}
+.tagline{
+    color: rgb(255, 255, 255);
+   
+}
+#whyx{
+    display: flex;
+    position: absolute;
+}
+.total{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 90px;
+    margin-top: 30px;
+    
+    
+}
+.box{
+    display: flex;
+    border-style: outset;
+    height:100px;
+    width:450px;
+    cursor: pointer;
+    font-size: larger;
+    background-color: rgb(118, 194, 128);
+    
+}
+.box:hover{
+    background-color: rgb(203, 235, 235);
+    transform: scale(1.1);
+    transition:transform 0.3s ease;
+}
+.aboutbg{
+    background-color: rgb(221, 150, 150);
+}
+.turkey{
+    overflow-x: hidden;
+}
+.places{
+    background-color: rgb(9, 134, 134);
+}
+.turkey{
+    display: flex;
+    border-style: outset;
+    height: 150px;
+    width:320px;
+    cursor: pointer;
+    background-image: url(turkeyimg1.jpg);
+    background-repeat: no-repeat;
+    background-position:center;
+    background-size: contain;
+    
+}
+/* .turkeyimg{
+    border-image: fill;
+} */
+section.destination{
+    margin-top: 100px;
+    text-align: center;
+}
+.destination.img{
+    display: flex;
+    justify-content: space-around;
+}
+.h2_places{
+    text-align: center;
+    margin-top: 3px;
+    margin-bottom: 20px;
+    margin-left: 3px;
+}
+.greece{
+    display: flex;
+    border-style: outset;
+    height: 150px;
+    width:320px;
+    cursor: pointer;
+    background-image: url(greece.img1.jpg);
+    background-repeat: no-repeat;
+    background-position:center;
+    background-size: contain;
+    
+}
+.france{
+    display: flex;
+    border-style: outset;
+    height: 150px;
+    width:320px;
+    cursor: pointer;
+    background-image: url(france.img);
+    background-repeat: no-repeat;
+    background-position:center;
+    background-size: contain;
+}
+.spain{
+    display: flex;
+    border-style: outset;
+    height: 150px;
+    width:320px;
+    cursor: pointer;
+    background-image: url(spain.img);
+    background-repeat: no-repeat;
+    background-position:center;
+    background-size: contain;
+}
+.navbarh{
+    text-decoration: none};
+.aboutturkey{
+    display: flex;
+    margin-left:20px;
+    
+}
+
+    
+#turkeyabt{
+    font-size: x-large;
+}
+.signup1{
+    color: rgb(0, 0, 0);
+    background-color: rgb(19, 100, 121);
+    font-size: large;
+    border-style:solid;
+    border-width:5px;
+    border-color: black;
+    width:500px;
+    text-align: center;
+    margin-left: 120px;
+    height: 500px;
+    
+}
+.signup{
+}
+.pno{
+    font-size:larger;
+    font-weight: bold;
+    
+}
+.mail{
+    font-size:larger ;
+    font-weight: bold;
+}
+#pno1{
+    width: 250px;
+    height: 30px;
+}
+#mail1{
+    width: 250px;
+    height: 30px;
+}
+.signupp{
+    background-color: white;
+}
+.signbtn{
+    width:100px;
+    height: 30px;
+    background-color:rgb(255, 205, 39)
+}
+.signup{
+    color: rgb(0, 0, 0);
+    font-size: large;
+    border-style: inset;
+    border-color: black;
+    margin-left: 0px;
+    height: 40px;
+    width:90px;
+    text-align: center;
+    padding-top: 5px;
+    background-color:rgb(9, 126, 9) ;
+}
+.package-price{
+    font-size: x-large;
+}
+.package-content1{
+    align-items: center;
+    justify-content: center;
+    padding-left: 100px;
+    font-size: larger;
+}
+.package-content2{
+    align-items: center;
+    justify-content: center;
+    padding-left: 100px;
+    font-size: larger;
+}
+.package-content3{
+    align-items: center;
+    justify-content: center;
+    padding-left: 100px;
+    font-size: larger;
+}
+
+.turkey1{
+ display: inline-block;
+    border-style:solid;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+.servicebody{
+    background-color: rgb(255, 255, 255);
+}
+.package{
+    font-weight: bold;
+    font-size: x-large;
+    align-items: center;
+    justify-content: center;
+    width: 500px;
+    margin: auto;
+   
+}
+.bali1{
+    display: inline-block;
+    border-style:solid;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+.bookform{
+    width:700px;
+    display: flexbox;
+    
+     text-align: center; 
+    justify-items: center;
+background-color: rgb(19, 100, 121);
+}
+/* asdfghjkgdfjvhvytbjhgyghnb */
+
+.package-image1{
+    height: 20px;
+    width: 100px;
+}
+.package-image2{
+    height: 20px;
+    width: 100px;
+}
+.swiss1{
+    display: inline-block;
+    border-style:solid;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+
+.baliimg{
+    width: 600px;
+    height: 400px;
+    overflow-x: hidden;
+}
+.service1{
+
+    text-align: center;
+    width: 250px;
+    background-color: bisque;
+font-family: cursive;
+font-weight: bold;
+column-gap: 20px;
+}
+.service2{
+  text-align: center;
+    width: 250px;
+background-color: bisque;
+font-family: cursive;
+font-weight: bold;
+}
+.service3{
+  text-align: center;
+    width: 250px;
+background-color: bisque;
+font-family: cursive;
+font-weight: bold;
+}
+.service4{
+  text-align: center;
+    width: 250px;
+background-color: bisque;
+font-family: cursive;
+font-weight: bold;
+}
+.service5{
+      text-align: center;
+    width: 250px;
+background-color: bisque;
+font-family: cursive;
+font-weight: bold;
+}
+.service{
+    display: flex;
+    padding-left: 20px;
+    margin-left: 100px;
+}
+.service6{
+    display: flex;
+    position: absolute;
+    padding-left:120px ;
+   
+}
+.service7{
+    display: flex;
+    position: absolute;
+    padding-left:120px ;
+   
+}
+.service1:hover{
+    transform: scaleX(1.1);
+}
+.service2:hover{
+    transform: scaleX(1.1);
+}
+.service3:hover{
+    transform: scaleX(1.1);
+}
+.service4:hover{
+    transform: scaleX(1.1);
+}
+.service5:hover{
+    transform: scaleX(1.1);
+}
+
+.aboutbg{
+   background-color: rgb(255, 255, 255);
+}
+.box{
+    background-color: bisque
+}
+.packageee{
+    background-color: bisque;
+}
+.popularpackages{
+    align-items: center;
+    justify-content: center;
+padding-left: 60px;
+
+}
+.turkeyimg{
+     width: 600px;
+    height: 475px;
+    overflow-x: hidden;
+}
+.swissimg{
+    width: 600px;
+    height: 400px;
+    overflow-x: hidden;
+}
+.swiss1{
+    margin-top: 40px;
+}
+.turkey1{
+    margin-top: 40px;
+}
+.france1{
+    margin-top: 40px;
+}
+.franceimg{
+    width: 600px;
+    height: 400px;
+    overflow-x: hidden;
+}
+.france1{
+   display: inline-block;
+    border-style:solid;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+.package-content4{
+    align-items: center;
+    justify-content: center;
+    padding-left: 100px;
+    font-size: larger;
+}
+.spain1{
+    margin-top: 40px;
+}
+.spainimg{
+    width: 600px;
+    height: 400px;
+    overflow-x: hidden;
+}
+.spain1{
+   display: inline-block;
+    border-style:solid;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+} 
+.package-content5{
+    align-items: center;
+    justify-content: center;
+    padding-left: 100px;
+    font-size: larger;
+}
+.package{
+    padding-left:20px;
+    padding-right:300px;
+}
+.contact1{
+    color: rgb(0, 0, 0);
+    background-color: bisque;
+    font-size: large;
+    border-style:solid;
+    border-width:5px;
+    border-color: black;
+    width:500px;
+    text-align: center;
+    margin-left: 120px;
+    height: 200px;
+    
+}
+.contact2{
+    margin-top: 40px;
+    color: rgb(0, 0, 0);
+    background-color: bisque;
+    font-size: large;
+    border-style:solid;
+    border-width:5px;
+    border-color: black;
+    width:500px;
+    text-align: center;
+    margin-left: 120px;
+    height: 200px;
+    
+}
+.copyright{
+padding-left:220px;
+
+}
+.contact1:hover{
+   
+    transform: scale(1.1);
+    transition:transform 0.3s ease;
+}
+.contact2:hover{
+   
+    transform: scale(1.1);
+    transition:transform 0.3s ease;
+}
+.bali1:hover{
+   
+    transform: scale(1.1);
+    transition:transform 0.3s ease;
+}
+.swiss1:hover{
+   
+    transform: scale(1.1);
+    transition:transform 0.3s ease;
+}
+.france1:hover{
+   
+    transform: scale(1.1);
+    transition:transform 0.3s ease;
+}
+.turkey1:hover{
+   
+    transform: scale(1.1);
+    transition:transform 0.3s ease;
+}
+.spain1:hover{
+   
+    transform: scale(1.1);
+    transition:transform 0.3s ease;
+}
